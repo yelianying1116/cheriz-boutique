@@ -619,7 +619,39 @@ const OTHER_PRODUCTS = [
 // ====================================
 // PLAT DU JOUR DISPLAY
 // ====================================
+// ====================================
+// DAILY DISH DATA
+// ====================================
 
+const DAILY_DISH = {
+    name: "Brocoli sauté aux légumes de saison, riz blanc",
+
+    description: `
+        Un délicieux mélange de brocolis et de légumes de saison,
+        délicatement sautés à l’huile d’olive avec de l’ail et des épices.
+        Servi avec du riz blanc moelleux, ce plat végétarien
+        offre une cuisine saine, savoureuse et équilibrée.
+    `,
+
+    image: "images/nos plats Brocoli sauté aux légumes de saison,  riz blanc.jpg",
+
+    ingredients: [
+        "Riz blanc",
+        "brocoli",
+        "carottes",
+        "courgettes",
+        "poivrons",
+        "ail",
+        "oignon",
+        "huile d’olive",
+        "sel",
+        "poivre noir",
+        "persil frais",
+        "épices"
+    ],
+
+    calories: "480 kcal / portion"
+};
 function displayDailyDish() {
 
     const nameElement =
